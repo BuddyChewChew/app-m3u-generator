@@ -51,6 +51,8 @@ https://jmp2.uk/stvp-CH28000014U
 https://jmp2.uk/stvp-CHBA3300018TD
 #EXTINF:-1 channel-id="CH700006GD" tvg-id="CH700006GD" tvg-chno="4581" tvg-name="Brut." tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CH700006GD_20261110T042829SQUARE.png" group-title="News",Brut.
 https://jmp2.uk/stvp-CH700006GD
+#EXTINF:-1 channel-id="CH410000392" tvg-id="CH410000392" tvg-chno="4760" tvg-name="Christmas Vibes" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CH410000392_20261201T055022SQUARE.png" group-title="Musik & Ambient",Christmas Vibes
+https://jmp2.uk/stvp-CH410000392
 #EXTINF:-1 channel-id="CHAJ3500001Z8" tvg-id="CHAJ3500001Z8" tvg-chno="4932" tvg-name="CineWestern" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CHAJ3500001Z8_20261117T042311SQUARE.png" group-title="Filme",CineWestern
 https://jmp2.uk/stvp-CHAJ3500001Z8
 #EXTINF:-1 channel-id="CHBB3900007I2" tvg-id="CHBB3900007I2" tvg-chno="4887" tvg-name="Ciné Nanar [FR]" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CHBB3900007I2_20250107T031338SQUARE.png" group-title="Filme",Ciné Nanar [FR]
@@ -113,8 +115,6 @@ https://jmp2.uk/stvp-CHBA1500012K9
 https://jmp2.uk/stvp-CHAJ32000026J
 #EXTINF:-1 channel-id="CH330000132" tvg-id="CH330000132" tvg-chno="4310" tvg-name="Faites entrer l'accusé [FR]" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CH330000132_20260609T042211SQUARE.png" group-title="Crime",Faites entrer l'accusé [FR]
 https://jmp2.uk/stvp-CH330000132
-#EXTINF:-1 channel-id="CH21000103W" tvg-id="CH21000103W" tvg-chno="4766" tvg-name="Fall Vibes" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CH21000103W_20261201T052331SQUARE.png" group-title="Musik & Ambient",Fall Vibes
-https://jmp2.uk/stvp-CH21000103W
 #EXTINF:-1 channel-id="CHBA150001090" tvg-id="CHBA150001090" tvg-chno="4950" tvg-name="Fantasja" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CHBA150001090_20250107T031354SQUARE.png" group-title="Filme",Fantasja
 https://jmp2.uk/stvp-CHBA150001090
 #EXTINF:-1 channel-id="CHBA3300010UC" tvg-id="CHBA3300010UC" tvg-chno="4631" tvg-name="FIFA+" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CHBA3300010UC_20250909T014556SQUARE.png" group-title="Fußball",FIFA+
@@ -123,6 +123,8 @@ https://jmp2.uk/stvp-CHBA3300010UC
 https://jmp2.uk/stvp-CHBD600003EI
 #EXTINF:-1 channel-id="CHBC3500004YJ" tvg-id="CHBC3500004YJ" tvg-chno="4905" tvg-name="Filmgold" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CHBC3500004YJ_20250107T025509SQUARE.png" group-title="Filme",Filmgold
 https://jmp2.uk/stvp-CHBC3500004YJ
+#EXTINF:-1 channel-id="CH2800005Q6" tvg-id="CH2800005Q6" tvg-chno="4621" tvg-name="Find the Pro" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CH2800005Q6_20261201T052340SQUARE.png" group-title="Sport",Find the Pro
+https://jmp2.uk/stvp-CH2800005Q6
 #EXTINF:-1 channel-id="CH220000164" tvg-id="CH220000164" tvg-chno="4769" tvg-name="Fireplace Vibes" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CH220000164_20260609T042217SQUARE.png" group-title="Musik & Ambient",Fireplace Vibes
 https://jmp2.uk/stvp-CH220000164
 #EXTINF:-1 channel-id="CH1300001XI" tvg-id="CH1300001XI" tvg-chno="4810" tvg-name="Fix&Foxi und Freunde" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CH1300001XI_20261006T033743SQUARE.png" group-title="Kids",Fix&Foxi und Freunde
@@ -149,6 +151,8 @@ https://jmp2.uk/stvp-CH2300002MI
 https://jmp2.uk/stvp-CH3300002MN
 #EXTINF:-1 channel-id="CH4800001LT" tvg-id="CH4800001LT" tvg-chno="4069" tvg-name="Hochzeit auf den ersten Blick" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CH4800001LT_20261026T041803SQUARE.png" group-title="Entertainment",Hochzeit auf den ersten Blick
 https://jmp2.uk/stvp-CH4800001LT
+#EXTINF:-1 channel-id="CH4100004QS" tvg-id="CH4100004QS" tvg-chno="4759" tvg-name="Holiday Fireplace Vibes" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CH4100004QS_20261201T055028SQUARE.png" group-title="Musik & Ambient",Holiday Fireplace Vibes
+https://jmp2.uk/stvp-CH4100004QS
 #EXTINF:-1 channel-id="CHBC4000003K9" tvg-id="CHBC4000003K9" tvg-chno="4312" tvg-name="Homicide [FR]" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CHBC4000003K9_20250107T031508SQUARE.png" group-title="Crime",Homicide [FR]
 https://jmp2.uk/stvp-CHBC4000003K9
 #EXTINF:-1 channel-id="CH48000025D" tvg-id="CH48000025D" tvg-chno="4004" tvg-name="Hudson & Rex" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CH48000025D_20261124T072307SQUARE.png" group-title="Crime",Hudson & Rex
@@ -339,6 +343,8 @@ https://jmp2.uk/stvp-CH23000031M
 https://jmp2.uk/stvp-CHBA3300026CA
 #EXTINF:-1 channel-id="CHBC800003LH" tvg-id="CHBC800003LH" tvg-chno="4751" tvg-name="Trace Latina [FR]" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CHBC800003LH_20250107T031536SQUARE.png" group-title="Musik & Ambient",Trace Latina [FR]
 https://jmp2.uk/stvp-CHBC800003LH
+#EXTINF:-1 channel-id="CH28000069G" tvg-id="CH28000069G" tvg-chno="4156" tvg-name="TV total" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CH28000069G_20261201T052349SQUARE.png" group-title="Entertainment",TV total
+https://jmp2.uk/stvp-CH28000069G
 #EXTINF:-1 channel-id="CH2000332L" tvg-id="CH2000332L" tvg-chno="4293" tvg-name="Vera" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CH2000332L_20260929T040143SQUARE.png" group-title="Crime",Vera
 https://jmp2.uk/stvp-CH2000332L
 #EXTINF:-1 channel-id="CH4400005U9" tvg-id="CH4400005U9" tvg-chno="4261" tvg-name="Vier Frauen & ein Todesfall" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CH4400005U9_20251209T125815SQUARE.png" group-title="Serien",Vier Frauen & ein Todesfall
@@ -355,6 +361,8 @@ https://jmp2.uk/stvp-CH2200006VD
 https://jmp2.uk/stvp-CH1000001V1
 #EXTINF:-1 channel-id="CHBA3300028G3" tvg-id="CHBA3300028G3" tvg-chno="4003" tvg-name="Wilder Planet" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CHBA3300028G3_20261124T072241SQUARE.png" group-title="Dokus & Wissen",Wilder Planet
 https://jmp2.uk/stvp-CHBA3300028G3
+#EXTINF:-1 channel-id="CH21000103W" tvg-id="CH21000103W" tvg-chno="4766" tvg-name="Winter Vibes" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CH21000103W_20261201T052331SQUARE.png" group-title="Musik & Ambient",Winter Vibes
+https://jmp2.uk/stvp-CH21000103W
 #EXTINF:-1 channel-id="CHBD5000001T0" tvg-id="CHBD5000001T0" tvg-chno="4675" tvg-name="World of Freesports - WoF" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CHBD5000001T0_20250107T025625SQUARE.png" group-title="Sport",World of Freesports - WoF
 https://jmp2.uk/stvp-CHBD5000001T0
 #EXTINF:-1 channel-id="CHBD2900001LI" tvg-id="CHBD2900001LI" tvg-chno="4677" tvg-name="World Poker Tour" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CHBD2900001LI_20250107T025623SQUARE.png" group-title="Sport",World Poker Tour

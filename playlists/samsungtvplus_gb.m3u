@@ -19,7 +19,7 @@ https://jmp2.uk/stvp-GB60000381
 https://jmp2.uk/stvp-GB2600015OS
 #EXTINF:-1 channel-id="GBBC900015D3" tvg-id="GBBC900015D3" tvg-chno="4488" tvg-name="Adventure Earth" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GBBC900015D3_20250107T022812SQUARE.png" group-title="Nature",Adventure Earth
 https://jmp2.uk/stvp-GBBC900015D3
-#EXTINF:-1 channel-id="GB2300005ML" tvg-id="GB2300005ML" tvg-chno="4564" tvg-name="Al Jazeera" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GB2300005ML_20251118T015422SQUARE.png" group-title="News",Al Jazeera
+#EXTINF:-1 channel-id="GB2300005ML" tvg-id="GB2300005ML" tvg-chno="4564" tvg-name="Al Jazeera" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GB2300005ML_20261202T005540SQUARE.png" group-title="News",Al Jazeera
 https://jmp2.uk/stvp-GB2300005ML
 #EXTINF:-1 channel-id="GB29000089Y" tvg-id="GB29000089Y" tvg-chno="4073" tvg-name="AMC Cupid" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GB29000089Y_20260901T102412SQUARE.png" group-title="Reality",AMC Cupid
 https://jmp2.uk/stvp-GB29000089Y
@@ -65,6 +65,8 @@ https://jmp2.uk/stvp-GBBA330003941
 https://jmp2.uk/stvp-GBBD3100005RX
 #EXTINF:-1 channel-id="GB4600003RY" tvg-id="GB4600003RY" tvg-chno="4381" tvg-name="Chaos on Cam" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GB4600003RY_20260310T031821SQUARE.png" group-title="Documentaries",Chaos on Cam
 https://jmp2.uk/stvp-GB4600003RY
+#EXTINF:-1 channel-id="GB4100004ZK" tvg-id="GB4100004ZK" tvg-chno="4760" tvg-name="Christmas Vibes" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GB4100004ZK_20261201T053556SQUARE.png" group-title="Music & Ambient",Christmas Vibes
+https://jmp2.uk/stvp-GB4100004ZK
 #EXTINF:-1 channel-id="GB1700004YC" tvg-id="GB1700004YC" tvg-chno="4521" tvg-name="CJ ENM K-Food & Travel" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GB1700004YC_20260915T041616SQUARE.png" group-title="Food & Travel",CJ ENM K-Food & Travel
 https://jmp2.uk/stvp-GB1700004YC
 #EXTINF:-1 channel-id="GB3900001TM" tvg-id="GB3900001TM" tvg-chno="4742" tvg-name="CJ ENM K-POP" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GB3900001TM_20260915T041610SQUARE.png" group-title="Music & Ambient",CJ ENM K-POP
@@ -145,8 +147,6 @@ https://jmp2.uk/stvp-GB3700011PO
 https://jmp2.uk/stvp-GB2700003KS
 #EXTINF:-1 channel-id="GBAJ40003642" tvg-id="GBAJ40003642" tvg-chno="4173" tvg-name="FailArmy" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GBAJ40003642_20260210T040011SQUARE.png" group-title="Entertainment",FailArmy
 https://jmp2.uk/stvp-GBAJ40003642
-#EXTINF:-1 channel-id="GB1800013A2" tvg-id="GB1800013A2" tvg-chno="4766" tvg-name="Fall Vibes" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GB1800013A2_20261201T053550SQUARE.png" group-title="Music & Ambient",Fall Vibes
-https://jmp2.uk/stvp-GB1800013A2
 #EXTINF:-1 channel-id="GB500007VM" tvg-id="GB500007VM" tvg-chno="4122" tvg-name="Family Feud" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GB500007VM_20250513T005729SQUARE.png" group-title="Entertainment",Family Feud
 https://jmp2.uk/stvp-GB500007VM
 #EXTINF:-1 channel-id="GBBC400000345" tvg-id="GBBC400000345" tvg-chno="4999" tvg-name="Festive Hub" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GBBC400000345_20261102T070542SQUARE.png" group-title="Entertainment",Festive Hub
@@ -205,6 +205,8 @@ https://jmp2.uk/stvp-GBBA2200005ZA
 https://jmp2.uk/stvp-GB1200002ON
 #EXTINF:-1 channel-id="GB3700005QK" tvg-id="GB3700005QK" tvg-chno="4362" tvg-name="Hoarders" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GB3700005QK_20250326T013514SQUARE.png" group-title="Documentaries",Hoarders
 https://jmp2.uk/stvp-GB3700005QK
+#EXTINF:-1 channel-id="GB4100005G9" tvg-id="GB4100005G9" tvg-chno="4759" tvg-name="Holiday Fireplace Vibes" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GB4100005G9_20261201T053603SQUARE.png" group-title="Music & Ambient",Holiday Fireplace Vibes
+https://jmp2.uk/stvp-GB4100005G9
 #EXTINF:-1 channel-id="GBBC900013K9" tvg-id="GBBC900013K9" tvg-chno="4086" tvg-name="Homes Under the Hammer" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GBBC900013K9_20260407T040234SQUARE.png" group-title="Reality",Homes Under the Hammer
 https://jmp2.uk/stvp-GBBC900013K9
 #EXTINF:-1 channel-id="GB4600001W9" tvg-id="GB4600001W9" tvg-chno="4144" tvg-name="Hot Ones" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GB4600001W9_20250107T031126SQUARE.png" group-title="Entertainment",Hot Ones
@@ -527,6 +529,8 @@ https://jmp2.uk/stvp-GB36000101C
 https://jmp2.uk/stvp-GBBD2300001C0
 #EXTINF:-1 channel-id="GBBC19000017V" tvg-id="GBBC19000017V" tvg-chno="4683" tvg-name="Vevo Pop" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GBBC19000017V_20250107T025833SQUARE.png" group-title="Music & Ambient",Vevo Pop
 https://jmp2.uk/stvp-GBBC19000017V
+#EXTINF:-1 channel-id="GB28000125S" tvg-id="GB28000125S" tvg-chno="4421" tvg-name="VICE" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GB28000125S_20261201T053610SQUARE.png" group-title="Documentaries",VICE
+https://jmp2.uk/stvp-GB28000125S
 #EXTINF:-1 channel-id="GB3400001ND" tvg-id="GB3400001ND" tvg-chno="4811" tvg-name="Video Game Heroes" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GB3400001ND_20250326T013440SQUARE.png" group-title="Kids",Video Game Heroes
 https://jmp2.uk/stvp-GB3400001ND
 #EXTINF:-1 channel-id="GBBC300003UQ" tvg-id="GBBC300003UQ" tvg-chno="4502" tvg-name="WaterBear" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GBBC300003UQ_20250107T025835SQUARE.png" group-title="Nature",WaterBear
@@ -541,6 +545,8 @@ https://jmp2.uk/stvp-GB4200010V1
 https://jmp2.uk/stvp-GB24000118Y
 #EXTINF:-1 channel-id="GBBB5000002PL" tvg-id="GBBB5000002PL" tvg-chno="4486" tvg-name="Wild Planet" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GBBB5000002PL_20261026T042440SQUARE.png" group-title="Nature",Wild Planet
 https://jmp2.uk/stvp-GBBB5000002PL
+#EXTINF:-1 channel-id="GB1800013A2" tvg-id="GB1800013A2" tvg-chno="4766" tvg-name="Winter Vibes" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GB1800013A2_20261201T053550SQUARE.png" group-title="Music & Ambient",Winter Vibes
+https://jmp2.uk/stvp-GB1800013A2
 #EXTINF:-1 channel-id="GBBD3000001QB" tvg-id="GBBD3000001QB" tvg-chno="4114" tvg-name="Wipeout Xtra Powered by Banijay" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GBBD3000001QB_20250107T030832SQUARE.png" group-title="Entertainment",Wipeout Xtra Powered by Banijay
 https://jmp2.uk/stvp-GBBD3000001QB
 #EXTINF:-1 channel-id="GBBD2900001VD" tvg-id="GBBD2900001VD" tvg-chno="4671" tvg-name="World Poker Tour" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GBBD2900001VD_20250107T030834SQUARE.png" group-title="Sport",World Poker Tour
@@ -553,5 +559,7 @@ https://jmp2.uk/stvp-GB500013LT
 https://jmp2.uk/stvp-GBBB3800005QO
 #EXTINF:-1 channel-id="GB2000016YM" tvg-id="GB2000016YM" tvg-chno="4623" tvg-name="Your Sports News" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GB2000016YM_20260811T045355SQUARE.png" group-title="Sport",Your Sports News
 https://jmp2.uk/stvp-GB2000016YM
+#EXTINF:-1 channel-id="GB1300002DM" tvg-id="GB1300002DM" tvg-chno="4188" tvg-name="Yu-Gi-Oh!" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GB1300002DM_20261201T053617SQUARE.png" group-title="Entertainment",Yu-Gi-Oh!
+https://jmp2.uk/stvp-GB1300002DM
 #EXTINF:-1 channel-id="GBBD1100013BJ" tvg-id="GBBD1100013BJ" tvg-chno="4243" tvg-name="Zee One" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GBBD1100013BJ_20250701T033240SQUARE.png" group-title="TV Series",Zee One
 https://jmp2.uk/stvp-GBBD1100013BJ
