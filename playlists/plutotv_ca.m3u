@@ -121,7 +121,7 @@ https://jmp2.uk/plu-6540fec1770cf1000866b65b.m3u8
 https://jmp2.uk/plu-6ad9030e9cc13e30e3011217.m3u8
 #EXTINF:-1 channel-id="62e92951c2db99000787c00d" tvg-id="62e92951c2db99000787c00d" tvg-chno="890" tvg-name="Deal or no Deal" tvg-logo="https://images.pluto.tv/channels/62e92951c2db99000787c00d/colorLogoPNG.png" group-title="Game Shows",Deal or no Deal
 https://jmp2.uk/plu-62e92951c2db99000787c00d.m3u8
-#EXTINF:-1 channel-id="62bdaf3470f09a000714a2f6" tvg-id="62bdaf3470f09a000714a2f6" tvg-chno="640" tvg-name="Degrassi" tvg-logo="https://images.pluto.tv/channels/62bdaf3470f09a000714a2f6/colorLogoPNG.png" group-title="Drama",Degrassi
+#EXTINF:-1 channel-id="62bdaf3470f09a000714a2f6" tvg-id="62bdaf3470f09a000714a2f6" tvg-chno="640" tvg-name="Degrassi" tvg-logo="https://images.pluto.tv/channels/62bdaf3470f09a000714a2f6/colorLogoPNG_1796315747392.png" group-title="Drama",Degrassi
 https://jmp2.uk/plu-62bdaf3470f09a000714a2f6.m3u8
 #EXTINF:-1 channel-id="62e922f6675f71000736db3b" tvg-id="62e922f6675f71000736db3b" tvg-chno="655" tvg-name="Doc Martin" tvg-logo="https://images.pluto.tv/channels/62e922f6675f71000736db3b/colorLogoPNG.png" group-title="Drama",Doc Martin
 https://jmp2.uk/plu-62e922f6675f71000736db3b.m3u8
@@ -509,3 +509,5 @@ https://jmp2.uk/plu-62ea4b755e8e770007387b79.m3u8
 https://jmp2.uk/plu-667d419415f35c0008942dd1.m3u8
 #EXTINF:-1 channel-id="654102ed770cf1000866c307" tvg-id="654102ed770cf1000866c307" tvg-chno="1402" tvg-name="Yo! MTV" tvg-logo="https://images.pluto.tv/channels/654102ed770cf1000866c307/colorLogoPNG.png" group-title="Music",Yo! MTV
 https://jmp2.uk/plu-654102ed770cf1000866c307.m3u8
+#EXTINF:-1 channel-id="6a4eb535269be3853419f4c7" tvg-id="6a4eb535269be3853419f4c7" tvg-chno="1302" tvg-name="Zuffa Boxing Prelims" tvg-logo="https://images.pluto.tv/channels/6a4eb535269be3853419f4c7/colorLogoPNG_1789072206988.png" group-title="Sports",Zuffa Boxing Prelims
+https://jmp2.uk/plu-6a4eb535269be3853419f4c7.m3u8
