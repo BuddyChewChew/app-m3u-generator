@@ -95,7 +95,7 @@ https://jmp2.uk/plu-5cb6f6f9a461406ffe4022cf.m3u8
 https://jmp2.uk/plu-63d91d2560bc8f0008a225e4.m3u8
 #EXTINF:-1 channel-id="680bb31c56ff83bcd685d64e" tvg-id="680bb31c56ff83bcd685d64e" tvg-chno="282" tvg-name="Farscape" tvg-logo="https://images.pluto.tv/channels/680bb31c56ff83bcd685d64e/colorLogoPNG_1747892593425.png" group-title="Sci-Fi & Fantasy",Farscape
 https://jmp2.uk/plu-680bb31c56ff83bcd685d64e.m3u8
-#EXTINF:-1 channel-id="5bd8282253ed2c6334ea10fa" tvg-id="5bd8282253ed2c6334ea10fa" tvg-chno="40" tvg-name="Fireplace" tvg-logo="https://images.pluto.tv/channels/5bd8282253ed2c6334ea10fa/colorLogoPNG.png" group-title="Merry Christmas!",Fireplace
+#EXTINF:-1 channel-id="5bd8282253ed2c6334ea10fa" tvg-id="5bd8282253ed2c6334ea10fa" tvg-chno="41" tvg-name="Fireplace" tvg-logo="https://images.pluto.tv/channels/5bd8282253ed2c6334ea10fa/colorLogoPNG.png" group-title="Merry Christmas!",Fireplace
 https://jmp2.uk/plu-5bd8282253ed2c6334ea10fa.m3u8
 #EXTINF:-1 channel-id="66a10eacfe11e500084c6925" tvg-id="66a10eacfe11e500084c6925" tvg-chno="201" tvg-name="Flashpoint" tvg-logo="https://images.pluto.tv/channels/66a10eacfe11e500084c6925/colorLogoPNG.png" group-title="Crime Drama",Flashpoint
 https://jmp2.uk/plu-66a10eacfe11e500084c6925.m3u8
@@ -135,6 +135,8 @@ https://jmp2.uk/plu-686fc8fe1889b4ad04604704.m3u8
 https://jmp2.uk/plu-61c49f1495f417000731cef0.m3u8
 #EXTINF:-1 channel-id="6900997e043e3df1897d017f" tvg-id="6900997e043e3df1897d017f" tvg-chno="209" tvg-name="Ironside" tvg-logo="https://images.pluto.tv/channels/6900997e043e3df1897d017f/colorLogoPNG_1761664014410.png" group-title="Crime Drama",Ironside
 https://jmp2.uk/plu-6900997e043e3df1897d017f.m3u8
+#EXTINF:-1 channel-id="63808f6ab313900007c5b1fa" tvg-id="63808f6ab313900007c5b1fa" tvg-chno="39" tvg-name="It's a Wonderful Life" tvg-logo="https://images.pluto.tv/channels/63808f6ab313900007c5b1fa/colorLogoPNG.png" group-title="Merry Christmas!",It's a Wonderful Life
+https://jmp2.uk/plu-63808f6ab313900007c5b1fa.m3u8
 #EXTINF:-1 channel-id="660e5dc60cd4630008f6198a" tvg-id="660e5dc60cd4630008f6198a" tvg-chno="206" tvg-name="JAG" tvg-logo="https://images.pluto.tv/channels/660e5dc60cd4630008f6198a/colorLogoPNG.png" group-title="Crime Drama",JAG
 https://jmp2.uk/plu-660e5dc60cd4630008f6198a.m3u8
 #EXTINF:-1 channel-id="622f498d119b4c000719c0b7" tvg-id="622f498d119b4c000719c0b7" tvg-chno="920" tvg-name="Judge Judy" tvg-logo="https://images.pluto.tv/channels/622f498d119b4c000719c0b7/colorLogoPNG.png" group-title="Entertainment",Judge Judy
@@ -317,7 +319,7 @@ https://jmp2.uk/plu-69c3c6c912e978ee49277dc7.m3u8
 https://jmp2.uk/plu-6490254fd2c47c00083a5743.m3u8
 #EXTINF:-1 channel-id="660c209e19ca71000846cf38" tvg-id="660c209e19ca71000846cf38" tvg-chno="909" tvg-name="That's 90s00s" tvg-logo="https://images.pluto.tv/channels/660c209e19ca71000846cf38/colorLogoPNG_1771233902958.png" group-title="Music",That's 90s00s
 https://jmp2.uk/plu-660c209e19ca71000846cf38.m3u8
-#EXTINF:-1 channel-id="64c37e710e086a0009e824ab" tvg-id="64c37e710e086a0009e824ab" tvg-chno="39" tvg-name="That's Christmas" tvg-logo="https://images.pluto.tv/channels/64c37e710e086a0009e824ab/colorLogoPNG_1793547746725.png" group-title="Merry Christmas!",That's Christmas
+#EXTINF:-1 channel-id="64c37e710e086a0009e824ab" tvg-id="64c37e710e086a0009e824ab" tvg-chno="40" tvg-name="That's Christmas" tvg-logo="https://images.pluto.tv/channels/64c37e710e086a0009e824ab/colorLogoPNG_1793547746725.png" group-title="Merry Christmas!",That's Christmas
 https://jmp2.uk/plu-64c37e710e086a0009e824ab.m3u8
 #EXTINF:-1 channel-id="6568a78d635c3c0008765f41" tvg-id="6568a78d635c3c0008765f41" tvg-chno="905" tvg-name="That's Rock" tvg-logo="https://images.pluto.tv/channels/6568a78d635c3c0008765f41/colorLogoPNG_1771232975260.png" group-title="Music",That's Rock
 https://jmp2.uk/plu-6568a78d635c3c0008765f41.m3u8

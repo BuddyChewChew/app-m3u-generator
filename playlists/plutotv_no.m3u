@@ -127,6 +127,8 @@ https://jmp2.uk/plu-61c1de93244e500007581d69.m3u8
 https://jmp2.uk/plu-697b5a6c9567bf7b5f71a350.m3u8
 #EXTINF:-1 channel-id="61c1d66518447e000717e4c2" tvg-id="61c1d66518447e000717e4c2" tvg-chno="522" tvg-name="Ex On The Beach" tvg-logo="https://images.pluto.tv/channels/61c1d66518447e000717e4c2/colorLogoPNG.png" group-title="Det beste fra MTV",Ex On The Beach
 https://jmp2.uk/plu-61c1d66518447e000717e4c2.m3u8
+#EXTINF:-1 channel-id="6b08517f84f640b0f4699e58" tvg-id="6b08517f84f640b0f4699e58" tvg-chno="3" tvg-name="Ex On The Beach Norge" tvg-logo="https://images.pluto.tv/channels/6b08517f84f640b0f4699e58/colorLogoPNG_1796209349102.png" group-title="Nytt på Pluto TV",Ex On The Beach Norge
+https://jmp2.uk/plu-6b08517f84f640b0f4699e58.m3u8
 #EXTINF:-1 channel-id="61815067b9802500076e16e0" tvg-id="61815067b9802500076e16e0" tvg-chno="738" tvg-name="FBI Files" tvg-logo="https://images.pluto.tv/channels/61815067b9802500076e16e0/colorLogoPNG.png" group-title="True Crime",FBI Files
 https://jmp2.uk/plu-61815067b9802500076e16e0.m3u8
 #EXTINF:-1 channel-id="660bfca524e1d000085b6007" tvg-id="660bfca524e1d000085b6007" tvg-chno="168" tvg-name="FIFA+" tvg-logo="https://images.pluto.tv/channels/660bfca524e1d000085b6007/colorLogoPNG_1750064601434.png" group-title="Sport",FIFA+
