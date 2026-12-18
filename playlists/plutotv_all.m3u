@@ -933,6 +933,8 @@ https://jmp2.uk/plu-6549337183595c000815ad05.m3u8
 https://jmp2.uk/plu-6aeb2344525f7ccedc0594c5.m3u8
 #EXTINF:-1 channel-id="69038c2ee0e0c5f8208c033a-gb" tvg-id="69038c2ee0e0c5f8208c033a" tvg-chno="369" tvg-name="Murdertown" tvg-logo="https://images.pluto.tv/channels/69038c2ee0e0c5f8208c033a/colorLogoPNG_1764182053634.png" group-title="United Kingdom",Murdertown
 https://jmp2.uk/plu-69038c2ee0e0c5f8208c033a.m3u8
+#EXTINF:-1 channel-id="6afb3e44365deb3f0203e1f2-us" tvg-id="6afb3e44365deb3f0203e1f2" tvg-chno="1085" tvg-name="Murdoch Mysteries" tvg-logo="https://images.pluto.tv/channels/6afb3e44365deb3f0203e1f2/colorLogoPNG_1797271693205.png" group-title="United States",Murdoch Mysteries
+https://jmp2.uk/plu-6afb3e44365deb3f0203e1f2.m3u8
 #EXTINF:-1 channel-id="6ad7a32a91d45be5658a50fa-us" tvg-id="6ad7a32a91d45be5658a50fa" tvg-chno="3108" tvg-name="Mysterious Worlds" tvg-logo="https://images.pluto.tv/channels/6ad7a32a91d45be5658a50fa/colorLogoPNG_1793382767636.png" group-title="United States",Mysterious Worlds
 https://jmp2.uk/plu-6ad7a32a91d45be5658a50fa.m3u8
 #EXTINF:-1 channel-id="61c4a09d6c959f0007189c93-gb" tvg-id="61c4a09d6c959f0007189c93" tvg-chno="800" tvg-name="Mystery TV" tvg-logo="https://images.pluto.tv/channels/61c4a09d6c959f0007189c93/colorLogoPNG.png" group-title="United Kingdom",Mystery TV
@@ -1747,6 +1749,8 @@ https://jmp2.uk/plu-6532e8342cf13100083b404c.m3u8
 https://jmp2.uk/plu-6532e7fa045c3d0008514ca7.m3u8
 #EXTINF:-1 channel-id="61e9af6bfbbcc6000700119b-us" tvg-id="61e9af6bfbbcc6000700119b" tvg-chno="2620" tvg-name="WeatherNation Los Angeles" tvg-logo="https://images.pluto.tv/channels/61e9af6bfbbcc6000700119b/colorLogoPNG.png" group-title="United States",WeatherNation Los Angeles
 https://jmp2.uk/plu-61e9af6bfbbcc6000700119b.m3u8
+#EXTINF:-1 channel-id="6afc7b4b5db95e3dace4712e-us" tvg-id="6afc7b4b5db95e3dace4712e" tvg-chno="1072" tvg-name="Weeds & Nurse Jackie" tvg-logo="https://images.pluto.tv/channels/6afc7b4b5db95e3dace4712e/colorLogoPNG_1796315885737.png" group-title="United States",Weeds & Nurse Jackie
+https://jmp2.uk/plu-6afc7b4b5db95e3dace4712e.m3u8
 #EXTINF:-1 channel-id="688a44cf5d73ec0a3f49718b-ca" tvg-id="688a44cf5d73ec0a3f49718b" tvg-chno="620" tvg-name="Weeds / Nurse Jackie" tvg-logo="https://images.pluto.tv/channels/688a44cf5d73ec0a3f49718b/colorLogoPNG_1756145413989.png" group-title="Canada",Weeds / Nurse Jackie
 https://jmp2.uk/plu-688a44cf5d73ec0a3f49718b.m3u8
 #EXTINF:-1 channel-id="5e8df4bc16e34700077e77d3-us" tvg-id="5e8df4bc16e34700077e77d3" tvg-chno="791" tvg-name="Western TV" tvg-logo="https://images.pluto.tv/channels/5e8df4bc16e34700077e77d3/colorLogoPNG.png" group-title="United States",Western TV
@@ -2919,7 +2923,7 @@ https://jmp2.uk/plu-61c1d66518447e000717e4c2.m3u8
 https://jmp2.uk/plu-61c09072a09bbe00078f5692.m3u8
 #EXTINF:-1 channel-id="61c0909b872c650008ed42e4-dk" tvg-id="61c0909b872c650008ed42e4" tvg-chno="519" tvg-name="Ex On The Beach" tvg-logo="https://images.pluto.tv/channels/61c0909b872c650008ed42e4/colorLogoPNG.png" group-title="Denmark",Ex On The Beach
 https://jmp2.uk/plu-61c0909b872c650008ed42e4.m3u8
-#EXTINF:-1 channel-id="6b08517f84f640b0f4699e58-no" tvg-id="6b08517f84f640b0f4699e58" tvg-chno="5" tvg-name="Ex On The Beach Norge" tvg-logo="https://images.pluto.tv/channels/6b08517f84f640b0f4699e58/colorLogoPNG_1796209349102.png" group-title="Norway",Ex On The Beach Norge
+#EXTINF:-1 channel-id="6b08517f84f640b0f4699e58-no" tvg-id="6b08517f84f640b0f4699e58" tvg-chno="2" tvg-name="Ex On The Beach Norge" tvg-logo="https://images.pluto.tv/channels/6b08517f84f640b0f4699e58/colorLogoPNG_1796209349102.png" group-title="Norway",Ex On The Beach Norge
 https://jmp2.uk/plu-6b08517f84f640b0f4699e58.m3u8
 #EXTINF:-1 channel-id="6b084e9113715d850c8d80e1-dk" tvg-id="6b084e9113715d850c8d80e1" tvg-chno="2" tvg-name="Ex on the Beach Danmark" tvg-logo="https://images.pluto.tv/channels/6b084e9113715d850c8d80e1/colorLogoPNG_1796209184784.png" group-title="Denmark",Ex on the Beach Danmark
 https://jmp2.uk/plu-6b084e9113715d850c8d80e1.m3u8
@@ -5543,6 +5547,12 @@ https://jmp2.uk/plu-65df704366eec8000898e32f.m3u8
 https://jmp2.uk/plu-65df713dec9fda0008b7a81d.m3u8
 #EXTINF:-1 channel-id="65df70b0f7f0af0008c3b316-br" tvg-id="65df70b0f7f0af0008c3b316" tvg-chno="925" tvg-name="South Park: Coleção Stan" tvg-logo="https://images.pluto.tv/channels/65df70b0f7f0af0008c3b316/colorLogoPNG.png" group-title="Brazil",South Park: Coleção Stan
 https://jmp2.uk/plu-65df70b0f7f0af0008c3b316.m3u8
+#EXTINF:-1 channel-id="66fcee104ca31f00080492e0-no" tvg-id="66fcee104ca31f00080492e0" tvg-chno="31" tvg-name="South Park: Holiday Collection" tvg-logo="https://images.pluto.tv/channels/66fcee104ca31f00080492e0/colorLogoPNG.png" group-title="Norway",South Park: Holiday Collection
+https://jmp2.uk/plu-66fcee104ca31f00080492e0.m3u8
+#EXTINF:-1 channel-id="66fcee79565d3a00088ac033-se" tvg-id="66fcee79565d3a00088ac033" tvg-chno="35" tvg-name="South Park: Holiday Collection" tvg-logo="https://images.pluto.tv/channels/66fcee79565d3a00088ac033/colorLogoPNG_1732002389202.png" group-title="Sweden",South Park: Holiday Collection
+https://jmp2.uk/plu-66fcee79565d3a00088ac033.m3u8
+#EXTINF:-1 channel-id="66fcedd95049580008d17ddf-dk" tvg-id="66fcedd95049580008d17ddf" tvg-chno="55" tvg-name="South Park: Holiday Collection" tvg-logo="https://images.pluto.tv/channels/66fcedd95049580008d17ddf/colorLogoPNG_1732002274368.png" group-title="Denmark",South Park: Holiday Collection
+https://jmp2.uk/plu-66fcedd95049580008d17ddf.m3u8
 #EXTINF:-1 channel-id="664f0ecc41af640008e37b43-no" tvg-id="664f0ecc41af640008e37b43" tvg-chno="139" tvg-name="South Park: Into the Stars" tvg-logo="https://images.pluto.tv/channels/664f0ecc41af640008e37b43/colorLogoPNG.png" group-title="Norway",South Park: Into the Stars
 https://jmp2.uk/plu-664f0ecc41af640008e37b43.m3u8
 #EXTINF:-1 channel-id="664f0eea0120f40008bf97d6-se" tvg-id="664f0eea0120f40008bf97d6" tvg-chno="95" tvg-name="South Park: Into the Stars" tvg-logo="https://images.pluto.tv/channels/664f0eea0120f40008bf97d6/colorLogoPNG.png" group-title="Sweden",South Park: Into the Stars
@@ -6309,7 +6319,7 @@ https://jmp2.uk/plu-698ddf5a8c21a5f2d64c14a8.m3u8
 https://jmp2.uk/plu-65dded6966eec80008947157.m3u8
 #EXTINF:-1 channel-id="6812206e1b3e3be031a5c363-es" tvg-id="6812206e1b3e3be031a5c363" tvg-chno="137" tvg-name="Águila Roja" tvg-logo="https://images.pluto.tv/channels/6812206e1b3e3be031a5c363/colorLogoPNG_1754647874286.png" group-title="Spain",Águila Roja
 https://jmp2.uk/plu-6812206e1b3e3be031a5c363.m3u8
-#EXTINF:-1 channel-id="6b08523ba45d4aa1f9151e40-no" tvg-id="6b08523ba45d4aa1f9151e40" tvg-chno="2" tvg-name="Åndenes makt" tvg-logo="https://images.pluto.tv/channels/6b08523ba45d4aa1f9151e40/colorLogoPNG_1796221805880.png" group-title="Norway",Åndenes makt
+#EXTINF:-1 channel-id="6b08523ba45d4aa1f9151e40-no" tvg-id="6b08523ba45d4aa1f9151e40" tvg-chno="5" tvg-name="Åndenes makt" tvg-logo="https://images.pluto.tv/channels/6b08523ba45d4aa1f9151e40/colorLogoPNG_1796221805880.png" group-title="Norway",Åndenes makt
 https://jmp2.uk/plu-6b08523ba45d4aa1f9151e40.m3u8
 #EXTINF:-1 channel-id="63c69c87808b740007599fe1-es" tvg-id="63c69c87808b740007599fe1" tvg-chno="363" tvg-name="Érase una vez..." tvg-logo="https://images.pluto.tv/channels/63c69c87808b740007599fe1/colorLogoPNG.png" group-title="Spain",Érase una vez...
 https://jmp2.uk/plu-63c69c87808b740007599fe1.m3u8

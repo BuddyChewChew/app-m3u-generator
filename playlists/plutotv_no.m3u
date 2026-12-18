@@ -127,7 +127,7 @@ https://jmp2.uk/plu-61c1de93244e500007581d69.m3u8
 https://jmp2.uk/plu-697b5a6c9567bf7b5f71a350.m3u8
 #EXTINF:-1 channel-id="61c1d66518447e000717e4c2" tvg-id="61c1d66518447e000717e4c2" tvg-chno="522" tvg-name="Ex On The Beach" tvg-logo="https://images.pluto.tv/channels/61c1d66518447e000717e4c2/colorLogoPNG.png" group-title="Det beste fra MTV",Ex On The Beach
 https://jmp2.uk/plu-61c1d66518447e000717e4c2.m3u8
-#EXTINF:-1 channel-id="6b08517f84f640b0f4699e58" tvg-id="6b08517f84f640b0f4699e58" tvg-chno="5" tvg-name="Ex On The Beach Norge" tvg-logo="https://images.pluto.tv/channels/6b08517f84f640b0f4699e58/colorLogoPNG_1796209349102.png" group-title="Nytt på Pluto TV",Ex On The Beach Norge
+#EXTINF:-1 channel-id="6b08517f84f640b0f4699e58" tvg-id="6b08517f84f640b0f4699e58" tvg-chno="2" tvg-name="Ex On The Beach Norge" tvg-logo="https://images.pluto.tv/channels/6b08517f84f640b0f4699e58/colorLogoPNG_1796209349102.png" group-title="Nytt på Pluto TV",Ex On The Beach Norge
 https://jmp2.uk/plu-6b08517f84f640b0f4699e58.m3u8
 #EXTINF:-1 channel-id="61815067b9802500076e16e0" tvg-id="61815067b9802500076e16e0" tvg-chno="738" tvg-name="FBI Files" tvg-logo="https://images.pluto.tv/channels/61815067b9802500076e16e0/colorLogoPNG.png" group-title="True Crime",FBI Files
 https://jmp2.uk/plu-61815067b9802500076e16e0.m3u8
@@ -357,6 +357,8 @@ https://jmp2.uk/plu-664f1370f78a8500092df452.m3u8
 https://jmp2.uk/plu-65d87fcb66eec8000887f4aa.m3u8
 #EXTINF:-1 channel-id="65d87fa0f7f0af0008b2358b" tvg-id="65d87fa0f7f0af0008b2358b" tvg-chno="134" tvg-name="South Park: Cartman Collection" tvg-logo="https://images.pluto.tv/channels/65d87fa0f7f0af0008b2358b/colorLogoPNG.png" group-title="South Park",South Park: Cartman Collection
 https://jmp2.uk/plu-65d87fa0f7f0af0008b2358b.m3u8
+#EXTINF:-1 channel-id="66fcee104ca31f00080492e0" tvg-id="66fcee104ca31f00080492e0" tvg-chno="31" tvg-name="South Park: Holiday Collection" tvg-logo="https://images.pluto.tv/channels/66fcee104ca31f00080492e0/colorLogoPNG.png" group-title="Jul på Pluto TV",South Park: Holiday Collection
+https://jmp2.uk/plu-66fcee104ca31f00080492e0.m3u8
 #EXTINF:-1 channel-id="664f0ecc41af640008e37b43" tvg-id="664f0ecc41af640008e37b43" tvg-chno="139" tvg-name="South Park: Into the Stars" tvg-logo="https://images.pluto.tv/channels/664f0ecc41af640008e37b43/colorLogoPNG.png" group-title="South Park",South Park: Into the Stars
 https://jmp2.uk/plu-664f0ecc41af640008e37b43.m3u8
 #EXTINF:-1 channel-id="65d87f53ec9fda0008a5b810" tvg-id="65d87f53ec9fda0008a5b810" tvg-chno="133" tvg-name="South Park: Kenny Collection" tvg-logo="https://images.pluto.tv/channels/65d87f53ec9fda0008a5b810/colorLogoPNG.png" group-title="South Park",South Park: Kenny Collection
@@ -451,5 +453,5 @@ https://jmp2.uk/plu-6440f6e25a0cd500083b1ca4.m3u8
 https://jmp2.uk/plu-67a9d77a15d6eb000837c6f4.m3u8
 #EXTINF:-1 channel-id="61c1d9b31a9c310008f8ee57" tvg-id="61c1d9b31a9c310008f8ee57" tvg-chno="860" tvg-name="iCarly" tvg-logo="https://images.pluto.tv/channels/61c1d9b31a9c310008f8ee57/colorLogoPNG.png" group-title="For barn",iCarly
 https://jmp2.uk/plu-61c1d9b31a9c310008f8ee57.m3u8
-#EXTINF:-1 channel-id="6b08523ba45d4aa1f9151e40" tvg-id="6b08523ba45d4aa1f9151e40" tvg-chno="2" tvg-name="Åndenes makt" tvg-logo="https://images.pluto.tv/channels/6b08523ba45d4aa1f9151e40/colorLogoPNG_1796221805880.png" group-title="Nytt på Pluto TV",Åndenes makt
+#EXTINF:-1 channel-id="6b08523ba45d4aa1f9151e40" tvg-id="6b08523ba45d4aa1f9151e40" tvg-chno="5" tvg-name="Åndenes makt" tvg-logo="https://images.pluto.tv/channels/6b08523ba45d4aa1f9151e40/colorLogoPNG_1796221805880.png" group-title="Nytt på Pluto TV",Åndenes makt
 https://jmp2.uk/plu-6b08523ba45d4aa1f9151e40.m3u8
