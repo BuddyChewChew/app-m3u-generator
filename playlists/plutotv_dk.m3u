@@ -343,6 +343,8 @@ https://jmp2.uk/plu-66c870112630fc0008137ae2.m3u8
 https://jmp2.uk/plu-629e095e511d4b00070c9f44.m3u8
 #EXTINF:-1 channel-id="61c19af83fae0a00078c8918" tvg-id="61c19af83fae0a00078c8918" tvg-chno="102" tvg-name="Paradise Hotel" tvg-logo="https://images.pluto.tv/channels/61c19af83fae0a00078c8918/colorLogoPNG.png" group-title="Dansk reality & underholdning",Paradise Hotel
 https://jmp2.uk/plu-61c19af83fae0a00078c8918.m3u8
+#EXTINF:-1 channel-id="6ae9ff4d911b1261803fb30a" tvg-id="6ae9ff4d911b1261803fb30a" tvg-chno="3" tvg-name="Paradise Hotel: Ny sæson" tvg-logo="https://images.pluto.tv/channels/6ae9ff4d911b1261803fb30a/colorLogoPNG_1797434882779.png" group-title="Nyt på Pluto TV",Paradise Hotel: Ny sæson
+https://jmp2.uk/plu-6ae9ff4d911b1261803fb30a.m3u8
 #EXTINF:-1 channel-id="662b71658dd8160008fc3abf" tvg-id="662b71658dd8160008fc3abf" tvg-chno="105" tvg-name="Paradise Hotel: Under lagnerne" tvg-logo="https://images.pluto.tv/channels/662b71658dd8160008fc3abf/colorLogoPNG.png" group-title="Dansk reality & underholdning",Paradise Hotel: Under lagnerne
 https://jmp2.uk/plu-662b71658dd8160008fc3abf.m3u8
 #EXTINF:-1 channel-id="61c0b6cffb9ae40007d099fe" tvg-id="61c0b6cffb9ae40007d099fe" tvg-chno="991" tvg-name="Paw Patrol" tvg-logo="https://images.pluto.tv/channels/61c0b6cffb9ae40007d099fe/colorLogoPNG.png" group-title="For børn",Paw Patrol
@@ -465,7 +467,7 @@ https://jmp2.uk/plu-61c19d329b8260000744331b.m3u8
 https://jmp2.uk/plu-61fb988e032c0100077d5252.m3u8
 #EXTINF:-1 channel-id="68adb066f7d7f0a9b9ff5d32" tvg-id="68adb066f7d7f0a9b9ff5d32" tvg-chno="1000" tvg-name="Smølferne" tvg-logo="https://images.pluto.tv/channels/68adb066f7d7f0a9b9ff5d32/colorLogoPNG_1760363216935.png" group-title="For børn",Smølferne
 https://jmp2.uk/plu-68adb066f7d7f0a9b9ff5d32.m3u8
-#EXTINF:-1 channel-id="61c098df897b9d00070375c8" tvg-id="61c098df897b9d00070375c8" tvg-chno="154" tvg-name="South Park" tvg-logo="https://images.pluto.tv/channels/61c098df897b9d00070375c8/colorLogoPNG_1754471522651.png" group-title="South Park",South Park
+#EXTINF:-1 channel-id="61c098df897b9d00070375c8" tvg-id="61c098df897b9d00070375c8" tvg-chno="154" tvg-name="South Park" tvg-logo="https://images.pluto.tv/channels/61c098df897b9d00070375c8/colorLogoPNG_1797840870936.png" group-title="South Park",South Park
 https://jmp2.uk/plu-61c098df897b9d00070375c8.m3u8
 #EXTINF:-1 channel-id="660bff28516d260008479e23" tvg-id="660bff28516d260008479e23" tvg-chno="164" tvg-name="South Park Armageddon" tvg-logo="https://images.pluto.tv/channels/660bff28516d260008479e23/colorLogoPNG.png" group-title="South Park",South Park Armageddon
 https://jmp2.uk/plu-660bff28516d260008479e23.m3u8
