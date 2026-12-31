@@ -12,7 +12,7 @@ This repository automatically generates M3U playlist files for various free ad-s
 | **Plex TV** | ✅ Online | Global (8+ Regions) | `plex_all.m3u` | `i.mjh.nz` (Auto-embedded) |
 | **Samsung TV Plus** | ✅ Online | Global (11+ Regions) | `samsungtvplus_all.m3u` | `i.mjh.nz` (Auto-embedded) |
 | **Roku Channel** | ✅ Online | US / All | `roku_all.m3u` | `i.mjh.nz` (Auto-embedded) |
-| **Tubi TV** | ❌  Offline | N/A | Removed | Relocated | [NEW TUBI HERE](https://github.com/BuddyChewChew/Tubi) |
+| **Tubi TV** | ❌  Offline | N/A | ⭐Relocated | Service Discontinued |
 | **Stirr TV** | ❌ Offline | N/A | Removed | Service Discontinued |
 
 ⭐⭐⭐ [NEW TUBI HERE](https://github.com/BuddyChewChew/Tubi) ⭐⭐⭐
