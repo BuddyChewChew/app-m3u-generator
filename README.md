@@ -15,8 +15,7 @@ This repository automatically generates M3U playlist files for various free ad-s
 | **Tubi TV** | ❌  Offline | N/A | Removed | Service Discontinued | [NEW TUBI HERE](https://github.com/BuddyChewChew/Tubi) |
 | **Stirr TV** | ❌ Offline | N/A | Removed | Service Discontinued |
 
-| **Tubi TV** | ❌  Offline | N/A | Removed | Service Discontinued | [NEW TUBI HERE](https://github.com/BuddyChewChew/Tubi) |
-
+| [NEW TUBI HERE](https://github.com/BuddyChewChew/Tubi) |
 
 ---
 
