@@ -1,6 +1,4 @@
 #EXTM3U url-tvg="https://github.com/matthuisman/i.mjh.nz/raw/master/SamsungTVPlus/ie.xml.gz"
-#EXTINF:-1 channel-id="IE2600004ST" tvg-id="IE2600004ST" tvg-chno="4002" tvg-name="100% Christmas - Rakuten TV" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IE2600004ST_20261110T044031SQUARE.png" group-title="Movies",100% Christmas - Rakuten TV
-https://jmp2.uk/stvp-IE2600004ST
 #EXTINF:-1 channel-id="IE3200003EI" tvg-id="IE3200003EI" tvg-chno="4206" tvg-name="5-Minute Crafts" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IE3200003EI_20261102T070629SQUARE.png" group-title="Entertainment",5-Minute Crafts
 https://jmp2.uk/stvp-IE3200003EI
 #EXTINF:-1 channel-id="IE2600005TF" tvg-id="IE2600005TF" tvg-chno="4997" tvg-name="Action Movies - Rakuten TV" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IE2600005TF_20261026T042525SQUARE.png" group-title="Movies",Action Movies - Rakuten TV
@@ -27,7 +25,7 @@ https://jmp2.uk/stvp-IEBB700023U1
 https://jmp2.uk/stvp-IEBB700022IR
 #EXTINF:-1 channel-id="IE35000018Y" tvg-id="IE35000018Y" tvg-chno="4634" tvg-name="Bundesliga" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/IE35000018Y_20260512T060109.png" group-title="Sports",Bundesliga
 https://jmp2.uk/stvp-IE35000018Y
-#EXTINF:-1 channel-id="IE4100004YZ" tvg-id="IE4100004YZ" tvg-chno="4760" tvg-name="Christmas Vibes" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/IE4100004YZ_20261201T053818.png" group-title="Travel",Christmas Vibes
+#EXTINF:-1 channel-id="IE4100004YZ" tvg-id="IE4100004YZ" tvg-chno="4760" tvg-name="Christmas Vibes" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/IE4100004YZ_20261201T053818.png" group-title="Entertainment",Christmas Vibes
 https://jmp2.uk/stvp-IE4100004YZ
 #EXTINF:-1 channel-id="IE2600003Q8" tvg-id="IE2600003Q8" tvg-chno="4906" tvg-name="Comedy Movies - Rakuten TV" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IE2600003Q8_20260707T052251SQUARE.png" group-title="Movies",Comedy Movies - Rakuten TV
 https://jmp2.uk/stvp-IE2600003Q8
@@ -47,6 +45,8 @@ https://jmp2.uk/stvp-IE70000456
 https://jmp2.uk/stvp-IE1600001EH
 #EXTINF:-1 channel-id="IE2600002AE" tvg-id="IE2600002AE" tvg-chno="4557" tvg-name="Euronews LIVE" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IE2600002AE_20260707T052258SQUARE.png" group-title="News",Euronews LIVE
 https://jmp2.uk/stvp-IE2600002AE
+#EXTINF:-1 channel-id="IE2600004ST" tvg-id="IE2600004ST" tvg-chno="4002" tvg-name="Family - Rakuten TV" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IE2600004ST_20261110T044031SQUARE.png" group-title="Movies",Family - Rakuten TV
+https://jmp2.uk/stvp-IE2600004ST
 #EXTINF:-1 channel-id="IE1600002XS" tvg-id="IE1600002XS" tvg-chno="4122" tvg-name="Family Feud" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IE1600002XS_20261013T054032SQUARE.png" group-title="Entertainment",Family Feud
 https://jmp2.uk/stvp-IE1600002XS
 #EXTINF:-1 channel-id="IE2900001AO" tvg-id="IE2900001AO" tvg-chno="4009" tvg-name="Festive Hub" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IE2900001AO_20261006T034211SQUARE.png" group-title="Entertainment",Festive Hub
@@ -93,8 +93,6 @@ https://jmp2.uk/stvp-IEBB700003RD
 https://jmp2.uk/stvp-IE2100004KD
 #EXTINF:-1 channel-id="IE2800001KZ" tvg-id="IE2800001KZ" tvg-chno="4236" tvg-name="Poldark" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IE2800001KZ_20260929T041851SQUARE.png" group-title="TV Series",Poldark
 https://jmp2.uk/stvp-IE2800001KZ
-#EXTINF:-1 channel-id="IE28000021O" tvg-id="IE28000021O" tvg-chno="4062" tvg-name="Project Runway" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IE28000021O_20261026T042558SQUARE.png" group-title="Entertainment",Project Runway
-https://jmp2.uk/stvp-IE28000021O
 #EXTINF:-1 channel-id="IE42000069K" tvg-id="IE42000069K" tvg-chno="4674" tvg-name="Racing TV Play" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IE42000069K_20260421T125840SQUARE.png" group-title="Sport",Racing TV Play
 https://jmp2.uk/stvp-IE42000069K
 #EXTINF:-1 channel-id="IE21000053N" tvg-id="IE21000053N" tvg-chno="4765" tvg-name="Rainy Day Vibes" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IE21000053N_20260609T045601SQUARE.png" group-title="Music & Ambient",Rainy Day Vibes

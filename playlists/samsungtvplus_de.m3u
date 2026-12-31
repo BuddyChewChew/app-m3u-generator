@@ -1,6 +1,4 @@
 #EXTM3U url-tvg="https://github.com/matthuisman/i.mjh.nz/raw/master/SamsungTVPlus/de.xml.gz"
-#EXTINF:-1 channel-id="DE26000085Y" tvg-id="DE26000085Y" tvg-chno="4852" tvg-name="100% Weihnachten - Rakuten TV" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DE26000085Y_20261006T143753SQUARE.png" group-title="Filme",100% Weihnachten - Rakuten TV
-https://jmp2.uk/stvp-DE26000085Y
 #EXTINF:-1 channel-id="DE3400005QJ" tvg-id="DE3400005QJ" tvg-chno="4296" tvg-name="Abschnitt 40 / GSG9" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DE3400005QJ_20251209T125838SQUARE.png" group-title="Crime",Abschnitt 40 / GSG9
 https://jmp2.uk/stvp-DE3400005QJ
 #EXTINF:-1 channel-id="DE2600005XA" tvg-id="DE2600005XA" tvg-chno="4880" tvg-name="Actionfilme - Rakuten TV" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DE2600005XA_20260707T050012SQUARE.png" group-title="Filme",Actionfilme - Rakuten TV
@@ -55,9 +53,7 @@ https://jmp2.uk/stvp-DE2800002LK
 https://jmp2.uk/stvp-DEBA3300027ZJ
 #EXTINF:-1 channel-id="DE160000644" tvg-id="DE160000644" tvg-chno="4208" tvg-name="Bob Ross: Die Freude am Malen" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DE160000644_20260210T035727SQUARE.png" group-title="Entertainment",Bob Ross: Die Freude am Malen
 https://jmp2.uk/stvp-DE160000644
-#EXTINF:-1 channel-id="DE2000004BG" tvg-id="DE2000004BG" tvg-chno="4777" tvg-name="CAR CITY ADVENTURES" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DE2000004BG_20250107T024816SQUARE.png" group-title="Kids",CAR CITY ADVENTURES
-https://jmp2.uk/stvp-DE2000004BG
-#EXTINF:-1 channel-id="DE41000037H" tvg-id="DE41000037H" tvg-chno="4760" tvg-name="Christmas Vibes" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/DE41000037H_20261201T052502.png" group-title="Travel",Christmas Vibes
+#EXTINF:-1 channel-id="DE41000037H" tvg-id="DE41000037H" tvg-chno="4760" tvg-name="Christmas Vibes" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/DE41000037H_20261201T052502.png" group-title="Entertainment",Christmas Vibes
 https://jmp2.uk/stvp-DE41000037H
 #EXTINF:-1 channel-id="DE3900002R1" tvg-id="DE3900002R1" tvg-chno="4753" tvg-name="CJ ENM K-POP" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DE3900002R1_20260915T035250SQUARE.png" group-title="Musik",CJ ENM K-POP
 https://jmp2.uk/stvp-DE3900002R1
@@ -127,6 +123,8 @@ https://jmp2.uk/stvp-DE2600003TR
 https://jmp2.uk/stvp-DEBA15000130L
 #EXTINF:-1 channel-id="DEAJ3200004UF" tvg-id="DEAJ3200004UF" tvg-chno="4170" tvg-name="FailArmy" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DEAJ3200004UF_20260210T035718SQUARE.png" group-title="Entertainment",FailArmy
 https://jmp2.uk/stvp-DEAJ3200004UF
+#EXTINF:-1 channel-id="DE26000085Y" tvg-id="DE26000085Y" tvg-chno="4852" tvg-name="Family - Rakuten TV" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DE26000085Y_20261006T143753SQUARE.png" group-title="Filme",Family - Rakuten TV
+https://jmp2.uk/stvp-DE26000085Y
 #EXTINF:-1 channel-id="DEBA1500011RJ" tvg-id="DEBA1500011RJ" tvg-chno="4950" tvg-name="Fantasja" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DEBA1500011RJ_20250107T023900SQUARE.png" group-title="Filme",Fantasja
 https://jmp2.uk/stvp-DEBA1500011RJ
 #EXTINF:-1 channel-id="DEBA3300019EB" tvg-id="DEBA3300019EB" tvg-chno="4639" tvg-name="FIFA+" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DEBA3300019EB_20251125T102307SQUARE.png" group-title="Fußball",FIFA+
@@ -355,7 +353,7 @@ https://jmp2.uk/stvp-DEBA3300016EV
 https://jmp2.uk/stvp-DEBD5100001XP
 #EXTINF:-1 channel-id="DE4600003OS" tvg-id="DE4600003OS" tvg-chno="4364" tvg-name="Swamp People - überleben im sumpf" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DE4600003OS_20260224T025342SQUARE.png" group-title="Dokus & Wissen",Swamp People - überleben im sumpf
 https://jmp2.uk/stvp-DE4600003OS
-#EXTINF:-1 channel-id="DE16000089X" tvg-id="DE16000089X" tvg-chno="4203" tvg-name="Talk?Now!" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/DE16000089X_20261208T060541.png" group-title="Talk",Talk?Now!
+#EXTINF:-1 channel-id="DE16000089X" tvg-id="DE16000089X" tvg-chno="4203" tvg-name="Talk?Now!" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/DE16000089X_20261208T060541.png" group-title="News",Talk?Now!
 https://jmp2.uk/stvp-DE16000089X
 #EXTINF:-1 channel-id="DEAJ700004BT" tvg-id="DEAJ700004BT" tvg-chno="4827" tvg-name="Teen Nick" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DEAJ700004BT_20250603T004853SQUARE.png" group-title="Kids",Teen Nick
 https://jmp2.uk/stvp-DEAJ700004BT

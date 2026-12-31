@@ -43,8 +43,6 @@ https://jmp2.uk/stvp-AUBD1800006YI
 https://jmp2.uk/stvp-AU2600001OV
 #EXTINF:-1 channel-id="AU1800009LD" tvg-id="AU1800009LD" tvg-chno="1270" tvg-name="Bring It!" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AU1800009LD_20260812T040557SQUARE.png" group-title="Reality",Bring It!
 https://jmp2.uk/stvp-AU1800009LD
-#EXTINF:-1 channel-id="AU1800003XQ" tvg-id="AU1800003XQ" tvg-chno="1664" tvg-name="Car City Adventures" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AU1800003XQ_20260812T040625SQUARE.png" group-title="Kids",Car City Adventures
-https://jmp2.uk/stvp-AU1800003XQ
 #EXTINF:-1 channel-id="AU3400004EN" tvg-id="AU3400004EN" tvg-chno="1126" tvg-name="CarWow" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AU3400004EN_20261026T044000SQUARE.png" group-title="Entertainment",CarWow
 https://jmp2.uk/stvp-AU3400004EN
 #EXTINF:-1 channel-id="AU4000013MH" tvg-id="AU4000013MH" tvg-chno="1273" tvg-name="Challenge Accepted" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AU4000013MH_20260812T040632SQUARE.png" group-title="Reality",Challenge Accepted
@@ -53,9 +51,7 @@ https://jmp2.uk/stvp-AU4000013MH
 https://jmp2.uk/stvp-AU2100026M9
 #EXTINF:-1 channel-id="AUBA3900021BP" tvg-id="AUBA3900021BP" tvg-chno="1278" tvg-name="Choppertown" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AUBA3900021BP_20260812T042851SQUARE.png" group-title="Reality",Choppertown
 https://jmp2.uk/stvp-AUBA3900021BP
-#EXTINF:-1 channel-id="AUBC18000085I" tvg-id="AUBC18000085I" tvg-chno="1000" tvg-name="Christmas Movies" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AUBC18000085I_20261117T051631SQUARE.png" group-title="Movies",Christmas Movies
-https://jmp2.uk/stvp-AUBC18000085I
-#EXTINF:-1 channel-id="AU3900001N3" tvg-id="AU3900001N3" tvg-chno="1916" tvg-name="Christmas Vibes" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/AU3900001N3_20261201T051929.png" group-title="Travel",Christmas Vibes
+#EXTINF:-1 channel-id="AU3900001N3" tvg-id="AU3900001N3" tvg-chno="1916" tvg-name="Christmas Vibes" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/AU3900001N3_20261201T051929.png" group-title="Entertainment",Christmas Vibes
 https://jmp2.uk/stvp-AU3900001N3
 #EXTINF:-1 channel-id="AU17000066M" tvg-id="AU17000066M" tvg-chno="1700" tvg-name="CJ ENM K-Food & Travel" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AU17000066M_20260915T040547SQUARE.png" group-title="International",CJ ENM K-Food & Travel
 https://jmp2.uk/stvp-AU17000066M
@@ -227,6 +223,8 @@ https://jmp2.uk/stvp-AU14000023W
 https://jmp2.uk/stvp-AU2800001BT
 #EXTINF:-1 channel-id="AUBC1800004N7" tvg-id="AUBC1800004N7" tvg-chno="1006" tvg-name="Movie Hub" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AUBC1800004N7_20261026T044009SQUARE.png" group-title="Movies",Movie Hub
 https://jmp2.uk/stvp-AUBC1800004N7
+#EXTINF:-1 channel-id="AUBC18000085I" tvg-id="AUBC18000085I" tvg-chno="1000" tvg-name="Movie Hub 2" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AUBC18000085I_20261117T051631SQUARE.png" group-title="Movies",Movie Hub 2
+https://jmp2.uk/stvp-AUBC18000085I
 #EXTINF:-1 channel-id="AUBA48000082F" tvg-id="AUBA48000082F" tvg-chno="1208" tvg-name="MovieSphere" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AUBA48000082F_20261013T051252SQUARE.png" group-title="Movies",MovieSphere
 https://jmp2.uk/stvp-AUBA48000082F
 #EXTINF:-1 channel-id="AU9000078T" tvg-id="AU9000078T" tvg-chno="1139" tvg-name="Mr Bean Animated" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AU9000078T_20260812T040955SQUARE.png" group-title="Entertainment",Mr Bean Animated
@@ -367,12 +365,12 @@ https://jmp2.uk/stvp-AUBD4100008J7
 https://jmp2.uk/stvp-AU2100003MU
 #EXTINF:-1 channel-id="AU2900002I6" tvg-id="AU2900002I6" tvg-chno="1608" tvg-name="That's 60s" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AU2900002I6_20261026T044019SQUARE.png" group-title="Music",That's 60s
 https://jmp2.uk/stvp-AU2900002I6
+#EXTINF:-1 channel-id="AUBA4000012P6" tvg-id="AUBA4000012P6" tvg-chno="1606" tvg-name="That's 70s" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AUBA4000012P6_20260812T042215SQUARE.png" group-title="Music",That's 70s
+https://jmp2.uk/stvp-AUBA4000012P6
 #EXTINF:-1 channel-id="AUBA40000130S" tvg-id="AUBA40000130S" tvg-chno="1605" tvg-name="That's 80s" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AUBA40000130S_20260812T042221SQUARE.png" group-title="Music",That's 80s
 https://jmp2.uk/stvp-AUBA40000130S
 #EXTINF:-1 channel-id="AU2900003SO" tvg-id="AU2900003SO" tvg-chno="1602" tvg-name="That's 90s 00s" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AU2900003SO_20261026T044022SQUARE.png" group-title="Music",That's 90s 00s
 https://jmp2.uk/stvp-AU2900003SO
-#EXTINF:-1 channel-id="AUBA4000012P6" tvg-id="AUBA4000012P6" tvg-chno="1606" tvg-name="That's Christmas" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AUBA4000012P6_20260812T042215SQUARE.png" group-title="Music",That's Christmas
-https://jmp2.uk/stvp-AUBA4000012P6
 #EXTINF:-1 channel-id="AUBA40000143R" tvg-id="AUBA40000143R" tvg-chno="1611" tvg-name="That's ROCK" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AUBA40000143R_20260812T043218SQUARE.png" group-title="Music",That's ROCK
 https://jmp2.uk/stvp-AUBA40000143R
 #EXTINF:-1 channel-id="AUBA3900019ON" tvg-id="AUBA3900019ON" tvg-chno="1726" tvg-name="The Archive" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AUBA3900019ON_20260812T043224SQUARE.png" group-title="International",The Archive

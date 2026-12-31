@@ -1,6 +1,4 @@
 #EXTM3U url-tvg="https://github.com/matthuisman/i.mjh.nz/raw/master/SamsungTVPlus/fi.xml.gz"
-#EXTINF:-1 channel-id="FI2700007SW" tvg-id="FI2700007SW" tvg-chno="4002" tvg-name="100% Joulu - Rakuten TV" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FI2700007SW_20261110T043619SQUARE.png" group-title="Elokuvat",100% Joulu - Rakuten TV
-https://jmp2.uk/stvp-FI2700007SW
 #EXTINF:-1 channel-id="FIBD23000011W" tvg-id="FIBD23000011W" tvg-chno="4995" tvg-name="Action Hollywood Movies" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FIBD23000011W_20250114T072838SQUARE.png" group-title="Elokuvat",Action Hollywood Movies
 https://jmp2.uk/stvp-FIBD23000011W
 #EXTINF:-1 channel-id="FI2200002CK" tvg-id="FI2200002CK" tvg-chno="4997" tvg-name="ActionZone" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FI2200002CK_20260707T051201SQUARE.png" group-title="Elokuvat",ActionZone
@@ -29,7 +27,7 @@ https://jmp2.uk/stvp-FIBB6000228H
 https://jmp2.uk/stvp-FIBB600023UX
 #EXTINF:-1 channel-id="FI2200003D1" tvg-id="FI2200003D1" tvg-chno="4948" tvg-name="Chills & Thrills" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FI2200003D1_20261110T043625SQUARE.png" group-title="Elokuvat",Chills & Thrills
 https://jmp2.uk/stvp-FI2200003D1
-#EXTINF:-1 channel-id="FI41000022Q" tvg-id="FI41000022Q" tvg-chno="4760" tvg-name="Christmas Vibes" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/FI41000022Q_20261201T053002.png" group-title="Travel",Christmas Vibes
+#EXTINF:-1 channel-id="FI41000022Q" tvg-id="FI41000022Q" tvg-chno="4760" tvg-name="Christmas Vibes" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/FI41000022Q_20261201T053002.png" group-title="Entertainment",Christmas Vibes
 https://jmp2.uk/stvp-FI41000022Q
 #EXTINF:-1 channel-id="FI2500001YJ" tvg-id="FI2500001YJ" tvg-chno="4740" tvg-name="Cool Summer Channel" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FI2500001YJ_20250114T072901SQUARE.png" group-title="Musiikki & Chill",Cool Summer Channel
 https://jmp2.uk/stvp-FI2500001YJ
@@ -137,12 +135,12 @@ https://jmp2.uk/stvp-FIBC4200002GO
 https://jmp2.uk/stvp-FI2100007VQ
 #EXTINF:-1 channel-id="FIBD400004WI" tvg-id="FIBD400004WI" tvg-chno="4206" tvg-name="People Are Awesome" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FIBD400004WI_20250114T073017SQUARE.png" group-title="Viihde",People Are Awesome
 https://jmp2.uk/stvp-FIBD400004WI
+#EXTINF:-1 channel-id="FI2700007SW" tvg-id="FI2700007SW" tvg-chno="4002" tvg-name="Perhe - Rakuten TV" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FI2700007SW_20261110T043619SQUARE.png" group-title="Elokuvat",Perhe - Rakuten TV
+https://jmp2.uk/stvp-FI2700007SW
 #EXTINF:-1 channel-id="FI300013ZC" tvg-id="FI300013ZC" tvg-chno="4603" tvg-name="PGA Tour" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FI300013ZC_20250218T040011SQUARE.png" group-title="Urheilu",PGA Tour
 https://jmp2.uk/stvp-FI300013ZC
 #EXTINF:-1 channel-id="FI3900001HT" tvg-id="FI3900001HT" tvg-chno="4874" tvg-name="Pohjois elokuvat" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FI3900001HT_20250114T073022SQUARE.png" group-title="Elokuvat",Pohjois elokuvat
 https://jmp2.uk/stvp-FI3900001HT
-#EXTINF:-1 channel-id="FI500003FI" tvg-id="FI500003FI" tvg-chno="4080" tvg-name="Project Runway" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FI500003FI_20250513T005511SQUARE.png" group-title="Reality",Project Runway
-https://jmp2.uk/stvp-FI500003FI
 #EXTINF:-1 channel-id="FI1200001QX" tvg-id="FI1200001QX" tvg-chno="4214" tvg-name="Quantum Makers" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FI1200001QX_20260707T051229SQUARE.png" group-title="Viihde",Quantum Makers
 https://jmp2.uk/stvp-FI1200001QX
 #EXTINF:-1 channel-id="FIBD2300002BF" tvg-id="FIBD2300002BF" tvg-chno="4799" tvg-name="Rabbids Invasion" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FIBD2300002BF_20250114T073025SQUARE.png" group-title="Lapset",Rabbids Invasion

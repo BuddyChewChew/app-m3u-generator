@@ -25,8 +25,6 @@ https://jmp2.uk/plu-69143de2a570568f53230cab.m3u8
 https://jmp2.uk/plu-6464cc595a0cd500088c7749.m3u8
 #EXTINF:-1 channel-id="6a0f0f7abfa576e1718f1d81" tvg-id="6a0f0f7abfa576e1718f1d81" tvg-chno="479" tvg-name="American Gladiators" tvg-logo="https://images.pluto.tv/channels/6a0f0f7abfa576e1718f1d81/colorLogoPNG_1782464511227.png" group-title="Realityserier",American Gladiators
 https://jmp2.uk/plu-6a0f0f7abfa576e1718f1d81.m3u8
-#EXTINF:-1 channel-id="6525426e81f942000833d131" tvg-id="6525426e81f942000833d131" tvg-chno="50" tvg-name="Andersens Julehemmelighed" tvg-logo="https://images.pluto.tv/channels/6525426e81f942000833d131/colorLogoPNG.png" group-title="Jul på Pluto TV",Andersens Julehemmelighed
-https://jmp2.uk/plu-6525426e81f942000833d131.m3u8
 #EXTINF:-1 channel-id="6177fb39b68ef1000725e59e" tvg-id="6177fb39b68ef1000725e59e" tvg-chno="755" tvg-name="Andromeda" tvg-logo="https://images.pluto.tv/channels/6177fb39b68ef1000725e59e/colorLogoPNG.png" group-title="Sci-Fi",Andromeda
 https://jmp2.uk/plu-6177fb39b68ef1000725e59e.m3u8
 #EXTINF:-1 channel-id="6964b6f5f7f6b0334bbf6cdb" tvg-id="6964b6f5f7f6b0334bbf6cdb" tvg-chno="1104" tvg-name="Anger Management" tvg-logo="https://images.pluto.tv/channels/6964b6f5f7f6b0334bbf6cdb/colorLogoPNG_1768208244782.png" group-title="Sitcoms",Anger Management
@@ -85,8 +83,6 @@ https://jmp2.uk/plu-61e82af27027f9000753c6e4.m3u8
 https://jmp2.uk/plu-69c2940612e978ee4920d9b0.m3u8
 #EXTINF:-1 channel-id="6400bc50953da40008b94668" tvg-id="6400bc50953da40008b94668" tvg-chno="853" tvg-name="COPS" tvg-logo="https://images.pluto.tv/channels/6400bc50953da40008b94668/colorLogoPNG.png" group-title="True Crime",COPS
 https://jmp2.uk/plu-6400bc50953da40008b94668.m3u8
-#EXTINF:-1 channel-id="6525419dc52b3600083db9c3" tvg-id="6525419dc52b3600083db9c3" tvg-chno="301" tvg-name="CSI" tvg-logo="https://images.pluto.tv/channels/6525419dc52b3600083db9c3/colorLogoPNG.png" group-title="Drama",CSI
-https://jmp2.uk/plu-6525419dc52b3600083db9c3.m3u8
 #EXTINF:-1 channel-id="65a93b0607e03a000895abda" tvg-id="65a93b0607e03a000895abda" tvg-chno="459" tvg-name="Car Chase" tvg-logo="https://images.pluto.tv/channels/65a93b0607e03a000895abda/colorLogoPNG.png" group-title="Realityserier",Car Chase
 https://jmp2.uk/plu-65a93b0607e03a000895abda.m3u8
 #EXTINF:-1 channel-id="66a7aa44cd0d31000843942b" tvg-id="66a7aa44cd0d31000843942b" tvg-chno="1108" tvg-name="Caroline in the City" tvg-logo="https://images.pluto.tv/channels/66a7aa44cd0d31000843942b/colorLogoPNG.png" group-title="Sitcoms",Caroline in the City
@@ -155,7 +151,7 @@ https://jmp2.uk/plu-61de96114757070008d33cae.m3u8
 https://jmp2.uk/plu-63a1cab19ab2df0007bf1c8b.m3u8
 #EXTINF:-1 channel-id="61c0909b872c650008ed42e4" tvg-id="61c0909b872c650008ed42e4" tvg-chno="519" tvg-name="Ex On The Beach" tvg-logo="https://images.pluto.tv/channels/61c0909b872c650008ed42e4/colorLogoPNG.png" group-title="Det bedste fra MTV",Ex On The Beach
 https://jmp2.uk/plu-61c0909b872c650008ed42e4.m3u8
-#EXTINF:-1 channel-id="6b084e9113715d850c8d80e1" tvg-id="6b084e9113715d850c8d80e1" tvg-chno="2" tvg-name="Ex on the Beach Danmark" tvg-logo="https://images.pluto.tv/channels/6b084e9113715d850c8d80e1/colorLogoPNG_1796209184784.png" group-title="Nyt på Pluto TV",Ex on the Beach Danmark
+#EXTINF:-1 channel-id="6b084e9113715d850c8d80e1" tvg-id="6b084e9113715d850c8d80e1" tvg-chno="3" tvg-name="Ex on the Beach Danmark" tvg-logo="https://images.pluto.tv/channels/6b084e9113715d850c8d80e1/colorLogoPNG_1796209184784.png" group-title="Nyt på Pluto TV",Ex on the Beach Danmark
 https://jmp2.uk/plu-6b084e9113715d850c8d80e1.m3u8
 #EXTINF:-1 channel-id="61814659533163000748aa04" tvg-id="61814659533163000748aa04" tvg-chno="863" tvg-name="FBI Files" tvg-logo="https://images.pluto.tv/channels/61814659533163000748aa04/colorLogoPNG.png" group-title="True Crime",FBI Files
 https://jmp2.uk/plu-61814659533163000748aa04.m3u8
@@ -313,12 +309,6 @@ https://jmp2.uk/plu-6578812b12d5ee000884c5c6.m3u8
 https://jmp2.uk/plu-65c33fd4dc10a40008f26af8.m3u8
 #EXTINF:-1 channel-id="6ae1d95ca9b3de1ec838a3e2" tvg-id="6ae1d95ca9b3de1ec838a3e2" tvg-chno="803" tvg-name="Most Haunted" tvg-logo="https://images.pluto.tv/channels/6ae1d95ca9b3de1ec838a3e2/colorLogoPNG_1793186278722.png" group-title="Paranormal",Most Haunted
 https://jmp2.uk/plu-6ae1d95ca9b3de1ec838a3e2.m3u8
-#EXTINF:-1 channel-id="6319ec31c62c3f00075c90b1" tvg-id="6319ec31c62c3f00075c90b1" tvg-chno="303" tvg-name="NCIS" tvg-logo="https://images.pluto.tv/channels/6319ec31c62c3f00075c90b1/colorLogoPNG.png" group-title="Drama",NCIS
-https://jmp2.uk/plu-6319ec31c62c3f00075c90b1.m3u8
-#EXTINF:-1 channel-id="6901d952ec12c3c759fdc7cd" tvg-id="6901d952ec12c3c759fdc7cd" tvg-chno="306" tvg-name="NCIS: Det bedste med Gibbs" tvg-logo="https://images.pluto.tv/channels/6901d952ec12c3c759fdc7cd/colorLogoPNG_1763121346503.png" group-title="Drama",NCIS: Det bedste med Gibbs
-https://jmp2.uk/plu-6901d952ec12c3c759fdc7cd.m3u8
-#EXTINF:-1 channel-id="68921b2f4fa995eff24df6c8" tvg-id="68921b2f4fa995eff24df6c8" tvg-chno="305" tvg-name="NCIS: Det bedste med Tony & Ziva" tvg-logo="https://images.pluto.tv/channels/68921b2f4fa995eff24df6c8/colorLogoPNG_1756105299557.png" group-title="Drama",NCIS: Det bedste med Tony & Ziva
-https://jmp2.uk/plu-68921b2f4fa995eff24df6c8.m3u8
 #EXTINF:-1 channel-id="66fbf4d3d7de140008d41f5b" tvg-id="66fbf4d3d7de140008d41f5b" tvg-chno="304" tvg-name="NCIS: Los Angeles" tvg-logo="https://images.pluto.tv/channels/66fbf4d3d7de140008d41f5b/colorLogoPNG.png" group-title="Drama",NCIS: Los Angeles
 https://jmp2.uk/plu-66fbf4d3d7de140008d41f5b.m3u8
 #EXTINF:-1 channel-id="6a68c47558918556e6078b1d" tvg-id="6a68c47558918556e6078b1d" tvg-chno="239" tvg-name="NFL Channel" tvg-logo="https://images.pluto.tv/channels/6a68c47558918556e6078b1d/colorLogoPNG_1785250985851.png" group-title="Sport",NFL Channel
@@ -343,7 +333,7 @@ https://jmp2.uk/plu-66c870112630fc0008137ae2.m3u8
 https://jmp2.uk/plu-629e095e511d4b00070c9f44.m3u8
 #EXTINF:-1 channel-id="61c19af83fae0a00078c8918" tvg-id="61c19af83fae0a00078c8918" tvg-chno="102" tvg-name="Paradise Hotel" tvg-logo="https://images.pluto.tv/channels/61c19af83fae0a00078c8918/colorLogoPNG.png" group-title="Dansk reality & underholdning",Paradise Hotel
 https://jmp2.uk/plu-61c19af83fae0a00078c8918.m3u8
-#EXTINF:-1 channel-id="6ae9ff4d911b1261803fb30a" tvg-id="6ae9ff4d911b1261803fb30a" tvg-chno="3" tvg-name="Paradise Hotel: Ny sæson" tvg-logo="https://images.pluto.tv/channels/6ae9ff4d911b1261803fb30a/colorLogoPNG_1797434882779.png" group-title="Nyt på Pluto TV",Paradise Hotel: Ny sæson
+#EXTINF:-1 channel-id="6ae9ff4d911b1261803fb30a" tvg-id="6ae9ff4d911b1261803fb30a" tvg-chno="2" tvg-name="Paradise Hotel: Ny sæson" tvg-logo="https://images.pluto.tv/channels/6ae9ff4d911b1261803fb30a/colorLogoPNG_1797434882779.png" group-title="Nyt på Pluto TV",Paradise Hotel: Ny sæson
 https://jmp2.uk/plu-6ae9ff4d911b1261803fb30a.m3u8
 #EXTINF:-1 channel-id="662b71658dd8160008fc3abf" tvg-id="662b71658dd8160008fc3abf" tvg-chno="105" tvg-name="Paradise Hotel: Under lagnerne" tvg-logo="https://images.pluto.tv/channels/662b71658dd8160008fc3abf/colorLogoPNG.png" group-title="Dansk reality & underholdning",Paradise Hotel: Under lagnerne
 https://jmp2.uk/plu-662b71658dd8160008fc3abf.m3u8

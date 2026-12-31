@@ -1,6 +1,4 @@
 #EXTM3U url-tvg="https://github.com/matthuisman/i.mjh.nz/raw/master/SamsungTVPlus/dk.xml.gz"
-#EXTINF:-1 channel-id="DK2600005LF" tvg-id="DK2600005LF" tvg-chno="4852" tvg-name="100% Jul - Rakuten TV" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DK2600005LF_20261006T143804SQUARE.png" group-title="Film",100% Jul - Rakuten TV
-https://jmp2.uk/stvp-DK2600005LF
 #EXTINF:-1 channel-id="DKBD2300001IM" tvg-id="DKBD2300001IM" tvg-chno="4995" tvg-name="Action Hollywood Movies" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DKBD2300001IM_20260407T035959SQUARE.png" group-title="Film",Action Hollywood Movies
 https://jmp2.uk/stvp-DKBD2300001IM
 #EXTINF:-1 channel-id="DK2600002IY" tvg-id="DK2600002IY" tvg-chno="4924" tvg-name="Actionfilm - Rakuten TV" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DK2600002IY_20260707T050526SQUARE.png" group-title="Film",Actionfilm - Rakuten TV
@@ -43,7 +41,7 @@ https://jmp2.uk/stvp-DKBB600018AQ
 https://jmp2.uk/stvp-DKBC1800008F0
 #EXTINF:-1 channel-id="DK22000042I" tvg-id="DK22000042I" tvg-chno="4948" tvg-name="Chills & Thrills" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DK22000042I_20261026T042124SQUARE.png" group-title="Film",Chills & Thrills
 https://jmp2.uk/stvp-DK22000042I
-#EXTINF:-1 channel-id="DK41000016W" tvg-id="DK41000016W" tvg-chno="4760" tvg-name="Christmas Vibes" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/DK41000016W_20261201T052614.png" group-title="Travel",Christmas Vibes
+#EXTINF:-1 channel-id="DK41000016W" tvg-id="DK41000016W" tvg-chno="4760" tvg-name="Christmas Vibes" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/DK41000016W_20261201T052614.png" group-title="Entertainment",Christmas Vibes
 https://jmp2.uk/stvp-DK41000016W
 #EXTINF:-1 channel-id="DK2500001WY" tvg-id="DK2500001WY" tvg-chno="4740" tvg-name="Cool Summer Channel" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DK2500001WY_20260324T034719SQUARE.png" group-title="Musik & Chill",Cool Summer Channel
 https://jmp2.uk/stvp-DK2500001WY
@@ -81,6 +79,8 @@ https://jmp2.uk/stvp-DK500002VH
 https://jmp2.uk/stvp-DK2600007E5
 #EXTINF:-1 channel-id="DKBC39000052X" tvg-id="DKBC39000052X" tvg-chno="4168" tvg-name="FailArmy" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DKBC39000052X_20260210T035801SQUARE.png" group-title="Underholdning",FailArmy
 https://jmp2.uk/stvp-DKBC39000052X
+#EXTINF:-1 channel-id="DK2600005LF" tvg-id="DK2600005LF" tvg-chno="4852" tvg-name="Familie - Rakuten TV" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DK2600005LF_20261006T143804SQUARE.png" group-title="Film",Familie - Rakuten TV
+https://jmp2.uk/stvp-DK2600005LF
 #EXTINF:-1 channel-id="DK5000045J" tvg-id="DK5000045J" tvg-chno="4122" tvg-name="Family Feud" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DK5000045J_20250819T033120SQUARE.png" group-title="Underholdning",Family Feud
 https://jmp2.uk/stvp-DK5000045J
 #EXTINF:-1 channel-id="DKBD1000003K2" tvg-id="DKBD1000003K2" tvg-chno="4631" tvg-name="FIFA+" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DKBD1000003K2_20260609T042701SQUARE.png" group-title="Sport",FIFA+
@@ -177,8 +177,6 @@ https://jmp2.uk/stvp-DKBC1800001X9
 https://jmp2.uk/stvp-DKBC1800007MM
 #EXTINF:-1 channel-id="DKBC1800003N1" tvg-id="DKBC1800003N1" tvg-chno="4296" tvg-name="Pluto TV Krimi" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DKBC1800003N1_20250114T115836SQUARE.png" group-title="Crime",Pluto TV Krimi
 https://jmp2.uk/stvp-DKBC1800003N1
-#EXTINF:-1 channel-id="DK500003C6" tvg-id="DK500003C6" tvg-chno="4080" tvg-name="Project Runway" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DK500003C6_20260505T035600SQUARE.png" group-title="Reality",Project Runway
-https://jmp2.uk/stvp-DK500003C6
 #EXTINF:-1 channel-id="DK1200002BT" tvg-id="DK1200002BT" tvg-chno="4214" tvg-name="Quantum Makers" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DK1200002BT_20260707T050632SQUARE.png" group-title="Underholdning",Quantum Makers
 https://jmp2.uk/stvp-DK1200002BT
 #EXTINF:-1 channel-id="DKBD23000029U" tvg-id="DKBD23000029U" tvg-chno="4799" tvg-name="Rabbids Invasion" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DKBD23000029U_20250624T021248SQUARE.png" group-title="Børneprogram",Rabbids Invasion
@@ -215,7 +213,7 @@ https://jmp2.uk/stvp-DKBD3100003J8
 https://jmp2.uk/stvp-DK34000016B
 #EXTINF:-1 channel-id="DK300003ND" tvg-id="DK300003ND" tvg-chno="4992" tvg-name="Sony One Action HITS" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DK300003ND_20261013T053635SQUARE.png" group-title="Film",Sony One Action HITS
 https://jmp2.uk/stvp-DK300003ND
-#EXTINF:-1 channel-id="DK300004U0" tvg-id="DK300004U0" tvg-chno="4905" tvg-name="Sony One Comedy HITS" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/DK300004U0_20261201T052633.png" group-title="Comedy",Sony One Comedy HITS
+#EXTINF:-1 channel-id="DK300004U0" tvg-id="DK300004U0" tvg-chno="4905" tvg-name="Sony One Comedy HITS" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/DK300004U0_20261201T052633.png" group-title="Entertainment",Sony One Comedy HITS
 https://jmp2.uk/stvp-DK300004U0
 #EXTINF:-1 channel-id="DK300002NF" tvg-id="DK300002NF" tvg-chno="4159" tvg-name="Sony One Comedy TV" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/DK300002NF_20260421T123652.png" group-title="Comedy",Sony One Comedy TV
 https://jmp2.uk/stvp-DK300002NF

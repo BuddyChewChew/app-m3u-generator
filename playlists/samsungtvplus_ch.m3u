@@ -1,6 +1,4 @@
 #EXTM3U url-tvg="https://github.com/matthuisman/i.mjh.nz/raw/master/SamsungTVPlus/ch.xml.gz"
-#EXTINF:-1 channel-id="CH26000056O" tvg-id="CH26000056O" tvg-chno="4852" tvg-name="100% Weihnachten - Rakuten TV" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CH26000056O_20261006T143742SQUARE.png" group-title="Filme",100% Weihnachten - Rakuten TV
-https://jmp2.uk/stvp-CH26000056O
 #EXTINF:-1 channel-id="CH3400004AF" tvg-id="CH3400004AF" tvg-chno="4296" tvg-name="Abschnitt 40 / GSG9" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CH3400004AF_20251209T125755SQUARE.png" group-title="Crime",Abschnitt 40 / GSG9
 https://jmp2.uk/stvp-CH3400004AF
 #EXTINF:-1 channel-id="CH2600004R1" tvg-id="CH2600004R1" tvg-chno="4880" tvg-name="Actionfilme - Rakuten TV" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CH2600004R1_20260707T045657SQUARE.png" group-title="Filme",Actionfilme - Rakuten TV
@@ -51,7 +49,7 @@ https://jmp2.uk/stvp-CH28000014U
 https://jmp2.uk/stvp-CHBA3300018TD
 #EXTINF:-1 channel-id="CH700006GD" tvg-id="CH700006GD" tvg-chno="4581" tvg-name="Brut." tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CH700006GD_20261110T042829SQUARE.png" group-title="News",Brut.
 https://jmp2.uk/stvp-CH700006GD
-#EXTINF:-1 channel-id="CH410000392" tvg-id="CH410000392" tvg-chno="4760" tvg-name="Christmas Vibes" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/CH410000392_20261201T055022.png" group-title="Travel",Christmas Vibes
+#EXTINF:-1 channel-id="CH410000392" tvg-id="CH410000392" tvg-chno="4760" tvg-name="Christmas Vibes" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/CH410000392_20261201T055022.png" group-title="Entertainment",Christmas Vibes
 https://jmp2.uk/stvp-CH410000392
 #EXTINF:-1 channel-id="CHAJ3500001Z8" tvg-id="CHAJ3500001Z8" tvg-chno="4932" tvg-name="CineWestern" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CHAJ3500001Z8_20261117T042311SQUARE.png" group-title="Filme",CineWestern
 https://jmp2.uk/stvp-CHAJ3500001Z8
@@ -115,6 +113,8 @@ https://jmp2.uk/stvp-CHBA1500012K9
 https://jmp2.uk/stvp-CHAJ32000026J
 #EXTINF:-1 channel-id="CH330000132" tvg-id="CH330000132" tvg-chno="4310" tvg-name="Faites entrer l'accusé [FR]" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CH330000132_20260609T042211SQUARE.png" group-title="Crime",Faites entrer l'accusé [FR]
 https://jmp2.uk/stvp-CH330000132
+#EXTINF:-1 channel-id="CH26000056O" tvg-id="CH26000056O" tvg-chno="4852" tvg-name="Family - Rakuten TV" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CH26000056O_20261006T143742SQUARE.png" group-title="Filme",Family - Rakuten TV
+https://jmp2.uk/stvp-CH26000056O
 #EXTINF:-1 channel-id="CHBA150001090" tvg-id="CHBA150001090" tvg-chno="4950" tvg-name="Fantasja" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CHBA150001090_20250107T031354SQUARE.png" group-title="Filme",Fantasja
 https://jmp2.uk/stvp-CHBA150001090
 #EXTINF:-1 channel-id="CHBA3300010UC" tvg-id="CHBA3300010UC" tvg-chno="4631" tvg-name="FIFA+" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CHBA3300010UC_20250909T014556SQUARE.png" group-title="Fußball",FIFA+
@@ -313,7 +313,7 @@ https://jmp2.uk/stvp-CH24000017D
 https://jmp2.uk/stvp-CH3200011YH
 #EXTINF:-1 channel-id="CHBA3300011A6" tvg-id="CHBA3300011A6" tvg-chno="4673" tvg-name="Strongman Champions League" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CHBA3300011A6_20250107T025607SQUARE.png" group-title="Sport",Strongman Champions League
 https://jmp2.uk/stvp-CHBA3300011A6
-#EXTINF:-1 channel-id="CH1600006QM" tvg-id="CH1600006QM" tvg-chno="4203" tvg-name="Talk?Now!" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/CH1600006QM_20261208T060319.png" group-title="Talk",Talk?Now!
+#EXTINF:-1 channel-id="CH1600006QM" tvg-id="CH1600006QM" tvg-chno="4203" tvg-name="Talk?Now!" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/CH1600006QM_20261208T060319.png" group-title="News",Talk?Now!
 https://jmp2.uk/stvp-CH1600006QM
 #EXTINF:-1 channel-id="CHAJ700004GX" tvg-id="CHAJ700004GX" tvg-chno="4827" tvg-name="Teen Nick" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CHAJ700004GX_20250603T004837SQUARE.png" group-title="Kids",Teen Nick
 https://jmp2.uk/stvp-CHAJ700004GX
