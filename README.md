@@ -38,7 +38,7 @@ This repository automatically generates M3U playlist files for various free ad-s
 
 ### 🔹 Samsung TV Plus
 **File:** `samsungtvplus_[region].m3u`
-* **Regions:** at, ca, ch, de, es, fr, gb, in, it, kr, us, and all.
+* **Regions:** at, ca, ch, de, es, fr, gb, in, it, kr, us, and all. + (More Added)
 
 ### 🔹 Roku TV
 * **Roku:** `roku_all.m3u` (Full Roku Linear lineup)
