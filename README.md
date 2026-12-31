@@ -42,7 +42,6 @@ This repository automatically generates M3U playlist files for various free ad-s
 
 ### 🔹 Roku TV & Tubi
 * **Roku:** `roku_all.m3u` (Full Roku Linear lineup)
-* **Tubi:** `tubi_all.m3u` (Live TV scraper)
 
 ---
 
