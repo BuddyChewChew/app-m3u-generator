@@ -313,7 +313,7 @@ https://jmp2.uk/stvp-CH24000017D
 https://jmp2.uk/stvp-CH3200011YH
 #EXTINF:-1 channel-id="CHBA3300011A6" tvg-id="CHBA3300011A6" tvg-chno="4673" tvg-name="Strongman Champions League" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CHBA3300011A6_20250107T025607SQUARE.png" group-title="Sport",Strongman Champions League
 https://jmp2.uk/stvp-CHBA3300011A6
-#EXTINF:-1 channel-id="CH1600006QM" tvg-id="CH1600006QM" tvg-chno="4203" tvg-name="Talk?Now!" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/CH1600006QM_20261208T060319.png" group-title="Educational",Talk?Now!
+#EXTINF:-1 channel-id="CH1600006QM" tvg-id="CH1600006QM" tvg-chno="4203" tvg-name="Talk?Now!" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/CH1600006QM_20261208T060319.png" group-title="News",Talk?Now!
 https://jmp2.uk/stvp-CH1600006QM
 #EXTINF:-1 channel-id="CHAJ700004GX" tvg-id="CHAJ700004GX" tvg-chno="4827" tvg-name="Teen Nick" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CHAJ700004GX_20250603T004837SQUARE.png" group-title="Kids",Teen Nick
 https://jmp2.uk/stvp-CHAJ700004GX
@@ -341,8 +341,6 @@ https://jmp2.uk/stvp-CH2600006TR
 https://jmp2.uk/stvp-CH23000031M
 #EXTINF:-1 channel-id="CHBA3300026CA" tvg-id="CHBA3300026CA" tvg-chno="4294" tvg-name="Top Serien" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CHBA3300026CA_20260224T030327SQUARE.png" group-title="Crime",Top Serien
 https://jmp2.uk/stvp-CHBA3300026CA
-#EXTINF:-1 channel-id="CHBC800003LH" tvg-id="CHBC800003LH" tvg-chno="4751" tvg-name="Trace Latina [FR]" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CHBC800003LH_20250107T031536SQUARE.png" group-title="Musik & Ambient",Trace Latina [FR]
-https://jmp2.uk/stvp-CHBC800003LH
 #EXTINF:-1 channel-id="CH28000069G" tvg-id="CH28000069G" tvg-chno="4156" tvg-name="TV total" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/CH28000069G_20261201T052349.png" group-title="Comedy",TV total
 https://jmp2.uk/stvp-CH28000069G
 #EXTINF:-1 channel-id="CH2000332L" tvg-id="CH2000332L" tvg-chno="4293" tvg-name="Vera" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CH2000332L_20260929T040143SQUARE.png" group-title="Crime",Vera
